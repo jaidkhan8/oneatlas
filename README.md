@@ -90,7 +90,7 @@ cp .env.example .env
 # 3. Create the database (once)
 createdb oneatlas          # or: psql -c "CREATE DATABASE oneatlas;"
 
-# 4. Create tables and seed realistic data (25 models, 8 labs, 11 providers, 5 benchmarks)
+# 4. Create tables and seed realistic data (33 models, 8 labs, 11 providers, 5 benchmarks)
 npx prisma db push
 npm run db:seed
 

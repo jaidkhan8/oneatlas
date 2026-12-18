@@ -6,7 +6,7 @@ import type { SerializedModelWithLab } from "@/lib/types";
 export const dynamic = "force-dynamic";
 
 /**
- * Browse-models page. The server loads the full model list (25 models) and
+ * Browse-models page. The server loads the full model list (33 models) and
  * the lab list once; ModelsExplorer then filters, sorts, searches and
  * paginates instantly in the browser, so a filter click never waits on a
  * server round-trip.
